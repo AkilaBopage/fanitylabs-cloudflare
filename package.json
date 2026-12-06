@@ -1,0 +1,20 @@
+{
+  "name": "fanitylabs-migration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "deploy": "cf deploy ./dist",
+    "deploy:check": "cf deploy ./dist --dry-run",
+    "preview": "node scripts/preview.mjs",
+    "assets": "node scripts/fetch-assets.mjs"
+  },
+  "devDependencies": {
+    "cf": "1.0.0-rc.7",
+    "esbuild": "^0.28.2",
+    "framer-motion": "^15.0.1",
+    "parse5": "8.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

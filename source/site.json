@@ -1,0 +1,1549 @@
+{
+  "source": {
+    "project": "fanitylabs",
+    "branch": "main",
+    "publishedOrigin": "https://fanity.framer.website",
+    "publishedSitemap": [
+      "/",
+      "/page"
+    ]
+  },
+  "pages": [
+    {
+      "name": "Home",
+      "path": "/",
+      "sections": [
+        {
+          "name": "nav",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Hero",
+          "id": "hero",
+          "anchors": [
+            "hero",
+            "lockup"
+          ],
+          "text": [
+            {
+              "text": "Growth Partner \nFor Fast-Growing SaaS & AI Brands.",
+              "tag": "h1"
+            },
+            {
+              "text": "Design and marketing that helps B2B buyers understand and choose you.",
+              "tag": "p"
+            },
+            {
+              "text": "Trusted by top AI & SaaS brands",
+              "tag": "p"
+            }
+          ],
+          "media": [
+            {
+              "file": "VXqBKjhy1kJcstej1D4bufZJp6A.svg",
+              "name": ""
+            },
+            {
+              "file": "9OaNPYG3NKJNId6HNAU3e6ogs.svg",
+              "name": ""
+            },
+            {
+              "file": "mYMwhDJ1luaAtNdVYvKkTOJjQ.png",
+              "name": "Swyftflo logo"
+            },
+            {
+              "file": "NJ21qO1BvwIShtjrwbNQAO0aq4.png",
+              "name": "Staffora logo"
+            },
+            {
+              "file": "eVRQGFqKqisAV5fXasql9AbSmCI.png",
+              "name": "Kintsugi logo"
+            },
+            {
+              "file": "9G5u4luf6LSx67l3BtPSja9mlk.png",
+              "name": "Alras logo"
+            }
+          ],
+          "links": [
+            {
+              "url": "https://cal.com",
+              "name": "Book a call"
+            }
+          ]
+        },
+        {
+          "name": "Highlights",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "About + Services Background",
+          "anchors": [
+            "services"
+          ],
+          "text": [
+            {
+              "text": "Tushan Janith, Founder",
+              "tag": "p"
+            },
+            {
+              "text": "Every project personally led, start to finish.",
+              "tag": "p"
+            },
+            {
+              "text": "Book a call",
+              "tag": "p"
+            },
+            {
+              "text": "Talk to founder",
+              "tag": "p"
+            },
+            {
+              "text": "Your Full Stack",
+              "tag": "h2"
+            },
+            {
+              "text": "Growth Partner",
+              "tag": "h2"
+            },
+            {
+              "text": "Marketing and design under one roof, so what you promise is what customers get.",
+              "tag": "p"
+            }
+          ],
+          "media": [
+            {
+              "file": "AM4IpBkllhbQqGXEnp9hHsVLxHo.png",
+              "name": "Avatar"
+            },
+            {
+              "file": "5pnZ2qMcmXrQEwoIJ6odsXR3c8.png",
+              "name": "WhatsApp logo"
+            },
+            {
+              "file": "FX8UsYCMhsyEtKWWZ4tuQZX5Rk.jpeg",
+              "name": ""
+            },
+            {
+              "file": "rmCtje5QhgwZ2vvQSXjcrwII.jpg",
+              "name": ""
+            },
+            {
+              "file": "DuOj7OFvF5GJJ3JtxryOqs9GZXk.png",
+              "name": ""
+            },
+            {
+              "file": "slGccqaLWP9JOuxSyYGixkZo8.png",
+              "name": ""
+            },
+            {
+              "file": "uIa1wiwwtyTBuhezctoCRUHFJ0.jpg",
+              "name": ""
+            },
+            {
+              "file": "ug435WBsN6iIHxRiP7E2CHuphWI.png",
+              "name": ""
+            },
+            {
+              "file": "x77ka56LNX3SUAWIU27k57ZEQg.jpeg",
+              "name": ""
+            },
+            {
+              "file": "sNOcCvemC7hJFFULP5j1SmTd2wQ.jpg",
+              "name": ""
+            },
+            {
+              "file": "GCYQxm7RZQFJae8sfhYOu4kbYE.jpg",
+              "name": ""
+            },
+            {
+              "file": "6cuQ88ohpNvnd18WqTXXlG8Gbjk.png",
+              "name": ""
+            }
+          ],
+          "links": [
+            {
+              "url": "#fff",
+              "name": "Meeting Cursors"
+            },
+            {
+              "url": "#111",
+              "name": "Meeting Cursors"
+            }
+          ]
+        },
+        {
+          "name": "Motion Trace Cursor",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Project",
+          "anchors": [
+            "case-study-02",
+            "case-study-03",
+            "empty-space",
+            "showreel"
+          ],
+          "text": [
+            {
+              "text": "Work that",
+              "tag": "h2"
+            },
+            {
+              "text": "moved the numbers.",
+              "tag": "h2"
+            },
+            {
+              "text": "Marketing and design working as one team, and what that did for the businesses we partnered with.",
+              "tag": "p"
+            },
+            {
+              "text": "Edits that earn attention.",
+              "tag": "h2"
+            },
+            {
+              "text": "No projects in this format yet.",
+              "tag": "p"
+            }
+          ],
+          "media": [
+            {
+              "file": "1TnuZdUOEfP5Egi4yfuHSC292w.png",
+              "name": ""
+            },
+            {
+              "file": "0XJgBKpQ37IIBQgTk0K7QbFKC2s.jpg",
+              "name": ""
+            },
+            {
+              "file": "40LQaPYgr7OomLTfmt5XsIu6wDo.png",
+              "name": ""
+            },
+            {
+              "file": "OAoIuEfv0MnkvB7Ra78e4WaY.png",
+              "name": ""
+            }
+          ],
+          "links": [
+            {
+              "url": "/work/swyftflo",
+              "name": ""
+            },
+            {
+              "url": "/work/alras",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "name": "Trusted + Team Background",
+          "anchors": [
+            "about"
+          ],
+          "text": [
+            {
+              "text": "Founder’s word",
+              "tag": "p"
+            },
+            {
+              "text": "“Fanity mapped every manual workflow we had, then helped us put AI to work across bookings, operations and customer support.”",
+              "tag": "p"
+            },
+            {
+              "text": "Founder name",
+              "tag": "p"
+            },
+            {
+              "text": "Founder name",
+              "tag": "p"
+            },
+            {
+              "text": "Founder & CEO, Alras",
+              "tag": "p"
+            },
+            {
+              "text": "Say hello to your growth crew.",
+              "tag": "h3"
+            },
+            {
+              "text": "A small, senior team of strategists, designers and marketers. No juniors learning on your budget and no hand-offs between agencies. The people you meet on the first call are the people doing the work.",
+              "tag": "p"
+            }
+          ],
+          "media": [
+            {
+              "file": "lGzplXoStHQbdekSH6XMSYSk2w.png",
+              "name": "Founder's Word"
+            },
+            {
+              "file": "40LQaPYgr7OomLTfmt5XsIu6wDo.png",
+              "name": "Alras logo"
+            },
+            {
+              "file": "JT9kVFUeX6g52x28hKoovzJyw4.png",
+              "name": ""
+            },
+            {
+              "file": "VuLSmu7dyKfB7Otjs0ZM4ayTk.png",
+              "name": ""
+            },
+            {
+              "file": "NdRWzPTMGJAuZXC40aOrsgrQLI.jpeg",
+              "name": ""
+            },
+            {
+              "file": "ctPi65pofAEggpF6tzyAUcXQRY.png",
+              "name": ""
+            },
+            {
+              "file": "nLUoprgHKX2YnOHXVBYGzGWhzog.png",
+              "name": ""
+            },
+            {
+              "file": "x2r422TjRBImAnJQcASIiWmiI.jpeg",
+              "name": ""
+            },
+            {
+              "file": "je3xhWglCYycd8A4XTtv5aEAsY.jpg",
+              "name": ""
+            },
+            {
+              "file": "hF2iiAIqqfLRbBuXVw7c4dqYbXI.png",
+              "name": ""
+            },
+            {
+              "file": "trdXF4Z8ngaZDwRWDiPkNuoeq0.png",
+              "name": ""
+            }
+          ],
+          "links": [
+            {
+              "url": "#2196F3",
+              "name": ""
+            },
+            {
+              "url": "https://cal.com/fanitylabs/30min",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "name": "Blog",
+          "anchors": [],
+          "text": [
+            {
+              "text": "Latest Insights",
+              "tag": "h2"
+            }
+          ],
+          "media": [],
+          "links": [
+            {
+              "url": "/blog",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "name": "Footer 2",
+          "id": "site-footer",
+          "anchors": [
+            "site-footer"
+          ],
+          "text": [],
+          "media": [],
+          "links": [
+            {
+              "url": "https://cal.com/framer-placeholder/default",
+              "name": ""
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "noIndexSite": false
+      }
+    },
+    {
+      "name": "Case Study",
+      "path": "/case-studies/:inu791J09",
+      "sections": [
+        {
+          "name": "nav",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Motion Trace Cursor",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Hero",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": [
+            {
+              "url": "https://cal.com",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "name": "Overview",
+          "anchors": [],
+          "text": [
+            {
+              "text": "Client",
+              "tag": "p"
+            },
+            {
+              "text": "Industry",
+              "tag": "p"
+            },
+            {
+              "text": "Services",
+              "tag": "p"
+            },
+            {
+              "text": "Timeline",
+              "tag": "p"
+            }
+          ],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Tablet Video",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Mobile Showcase",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Showcase",
+          "anchors": [],
+          "text": [
+            {
+              "text": "Every state, designed with intent.",
+              "tag": "h2"
+            },
+            {
+              "text": "From the everyday path to the edge cases, each screen answers the question the user is asking in that moment.",
+              "tag": "p"
+            },
+            {
+              "text": "“",
+              "tag": "p"
+            }
+          ],
+          "media": [],
+          "links": [
+            {
+              "url": "https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4",
+              "name": "Showcase Video"
+            }
+          ]
+        },
+        {
+          "name": "Results",
+          "id": "results",
+          "anchors": [
+            "results"
+          ],
+          "text": [
+            {
+              "text": "The work, by the numbers.",
+              "tag": "h2"
+            },
+            {
+              "text": "01",
+              "tag": "p"
+            },
+            {
+              "text": "02",
+              "tag": "p"
+            },
+            {
+              "text": "03",
+              "tag": "p"
+            }
+          ],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "More Case Studies",
+          "anchors": [],
+          "text": [
+            {
+              "text": "More case studies",
+              "tag": "h2"
+            }
+          ],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "CTA",
+          "anchors": [],
+          "text": [
+            {
+              "text": "Your growth story could be next.",
+              "tag": "h2"
+            },
+            {
+              "text": "Tell us where you want to be in six months. We will show you how we would get there.",
+              "tag": "p"
+            }
+          ],
+          "media": [],
+          "links": [
+            {
+              "url": "https://cal.com",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "name": "Footer 2",
+          "id": "site-footer",
+          "anchors": [
+            "site-footer"
+          ],
+          "text": [],
+          "media": [],
+          "links": [
+            {
+              "url": "https://cal.com/framer-placeholder/default",
+              "name": ""
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "description": "{{Short Description}}"
+      }
+    },
+    {
+      "name": "Blog",
+      "path": "/blog",
+      "sections": [
+        {
+          "name": "nav",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Motion Trace Cursor",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Blog Main",
+          "anchors": [],
+          "text": [
+            {
+              "text": "Tips, tricks, and\nsharp insights.",
+              "tag": "p"
+            },
+            {
+              "text": "Actionable ideas on design, growth and product from the Fanity team, updated regularly.",
+              "tag": "p"
+            }
+          ],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "CTA",
+          "anchors": [],
+          "text": [
+            {
+              "text": "It’s time to ship\nyour next big thing",
+              "tag": "p"
+            }
+          ],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Footer 2",
+          "id": "site-footer",
+          "anchors": [
+            "site-footer"
+          ],
+          "text": [],
+          "media": [],
+          "links": [
+            {
+              "url": "https://cal.com/framer-placeholder/default",
+              "name": ""
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "title": "Blog | Fanity Labs",
+        "description": "Actionable ideas on design, growth and product from the Fanity team, updated regularly."
+      }
+    },
+    {
+      "name": "Blog Post",
+      "path": "/blog/:tO_GsYGny",
+      "sections": [
+        {
+          "name": "nav",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Motion Trace Cursor",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Post Main",
+          "anchors": [],
+          "text": [
+            {
+              "text": "by",
+              "tag": "p"
+            },
+            {
+              "text": "•",
+              "tag": "p"
+            },
+            {
+              "text": "Get Fresh Insights and Latest Updates",
+              "tag": "p"
+            },
+            {
+              "text": "New work, process breakdowns and updates from the Fanity team.",
+              "tag": "p"
+            },
+            {
+              "text": "Email",
+              "tag": "p"
+            },
+            {
+              "text": "Share this article",
+              "tag": "p"
+            },
+            {
+              "text": "More Insights",
+              "tag": "h2"
+            }
+          ],
+          "media": [],
+          "links": [
+            {
+              "url": "/blog",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "name": "Footer 2",
+          "id": "site-footer",
+          "anchors": [
+            "site-footer"
+          ],
+          "text": [],
+          "media": [],
+          "links": [
+            {
+              "url": "https://cal.com/framer-placeholder/default",
+              "name": ""
+            }
+          ]
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "Alras Case Study",
+      "path": "/work/alras",
+      "sections": [
+        {
+          "name": "nav",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "CS Hero",
+          "anchors": [],
+          "text": [],
+          "media": [
+            {
+              "file": "JTHmPTDb4mMvmkNylyh8g9ZM.jpg",
+              "name": "CS Hero"
+            },
+            {
+              "file": "1e0awyQZt3Kag6NIYSaiwaEa8E.png",
+              "name": "CS Hero"
+            }
+          ],
+          "links": [
+            {
+              "url": "https://framerusercontent.com/assets/bzcEz4ZXcMvJ1vkyxG0xPk13eUU.mp4",
+              "name": "CS Hero"
+            },
+            {
+              "url": "#fff",
+              "name": "CS Hero"
+            },
+            {
+              "url": "#071029",
+              "name": "CS Hero"
+            },
+            {
+              "url": "#12306E",
+              "name": "CS Hero"
+            },
+            {
+              "url": "#2A5BD6",
+              "name": "CS Hero"
+            }
+          ]
+        },
+        {
+          "name": "Overview",
+          "anchors": [],
+          "text": [
+            {
+              "text": "Client",
+              "tag": "p"
+            },
+            {
+              "text": "Alras",
+              "tag": "p"
+            },
+            {
+              "text": "Industry",
+              "tag": "p"
+            },
+            {
+              "text": "Travel Tech · Business travel",
+              "tag": "p"
+            },
+            {
+              "text": "Services",
+              "tag": "p"
+            },
+            {
+              "text": "Design, Strategy, AI transformation",
+              "tag": "p"
+            },
+            {
+              "text": "Focus",
+              "tag": "p"
+            },
+            {
+              "text": "Vision, AI experiences",
+              "tag": "p"
+            },
+            {
+              "text": "Defining the future of business travel and driving AI transformation.",
+              "tag": "h2"
+            },
+            {
+              "text": "The challenge",
+              "tag": "h2"
+            },
+            {
+              "text": "Corporate travel booking hasn’t fundamentally changed in decades. A single business trip still means juggling dozens of tabs for flights, hotels, meetings and approvals, and every change sends the traveller back to the start.",
+              "tag": "p"
+            },
+            {
+              "text": "Alras needed booking that understood the reason for the trip, not just the search box, and that could carry the whole journey from one place.",
+              "tag": "p"
+            },
+            {
+              "text": "The outcome",
+              "tag": "h2"
+            },
+            {
+              "text": "We rethought how business travel happens, moving from dozens of tabs to personalised, dynamic AI-powered booking. Smart curation, proactive intelligence and consistent patterns let travellers plan, change and book an entire trip from a single conversation.",
+              "tag": "p"
+            },
+            {
+              "text": "Outcomes: market distinction, market expansion and cultural relevance.",
+              "tag": "p"
+            }
+          ],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "CS Intro",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": [
+            {
+              "url": "#FFFFFF",
+              "name": "CS Intro"
+            },
+            {
+              "url": "#2D5BD7",
+              "name": "CS Intro"
+            },
+            {
+              "url": "#6A7BFF",
+              "name": "CS Intro"
+            },
+            {
+              "url": "#38B6FF",
+              "name": "CS Intro"
+            }
+          ]
+        },
+        {
+          "name": "CS Bento",
+          "anchors": [],
+          "text": [],
+          "media": [
+            {
+              "file": "jc5tQIKgrRPl2g0BJXGDim4F0.png",
+              "name": "CS Bento"
+            }
+          ],
+          "links": [
+            {
+              "url": "#3FB950",
+              "name": "CS Bento"
+            },
+            {
+              "url": "#4C7BEA",
+              "name": "CS Bento"
+            },
+            {
+              "url": "#1B3A9E",
+              "name": "CS Bento"
+            },
+            {
+              "url": "#FFFFFF",
+              "name": "CS Bento"
+            }
+          ]
+        },
+        {
+          "name": "CS Image",
+          "anchors": [],
+          "text": [],
+          "media": [
+            {
+              "file": "oeEdjF9DNYZOJ7nrGQTFKHNNE.jpg",
+              "name": "CS Image"
+            }
+          ],
+          "links": [
+            {
+              "url": "#E9EDF8",
+              "name": "CS Image"
+            },
+            {
+              "url": "#FFFFFF",
+              "name": "CS Image"
+            }
+          ]
+        },
+        {
+          "name": "CS Gallery",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": [
+            {
+              "url": "#111318",
+              "name": "CS Gallery"
+            },
+            {
+              "url": "#FFFFFF",
+              "name": "CS Gallery"
+            }
+          ]
+        },
+        {
+          "name": "CS Platforms",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": [
+            {
+              "url": "#2D5BD7",
+              "name": "CS Platforms"
+            },
+            {
+              "url": "#1B3A9E",
+              "name": "CS Platforms"
+            },
+            {
+              "url": "#FFFFFF",
+              "name": "CS Platforms"
+            }
+          ]
+        },
+        {
+          "name": "CS Watermark",
+          "anchors": [],
+          "text": [],
+          "media": [
+            {
+              "file": "oeEdjF9DNYZOJ7nrGQTFKHNNE.jpg",
+              "name": "CS Watermark"
+            }
+          ],
+          "links": [
+            {
+              "url": "https://framerusercontent.com/assets/yyzuQj0uJNw2u3PRHi5HZ5GXSxo.mp4",
+              "name": "CS Watermark"
+            },
+            {
+              "url": "#BFD0FF",
+              "name": "CS Watermark"
+            },
+            {
+              "url": "#2A5BD6",
+              "name": "CS Watermark"
+            },
+            {
+              "url": "#FFFFFF",
+              "name": "CS Watermark"
+            }
+          ]
+        },
+        {
+          "name": "CS More",
+          "anchors": [],
+          "text": [],
+          "media": [
+            {
+              "file": "mYMwhDJ1luaAtNdVYvKkTOJjQ.png",
+              "name": "CS More"
+            },
+            {
+              "file": "DNqOYeUJjqZeYWxHQNvFBAHkK4E.jpg",
+              "name": "CS More"
+            },
+            {
+              "file": "SjE3EkaxBoDb1eqjLygcMoqoh2A.png",
+              "name": "CS More"
+            },
+            {
+              "file": "VtFg5Fr9Xcn8HeYN7wyxC6hJV44.jpg",
+              "name": "CS More"
+            }
+          ],
+          "links": [
+            {
+              "url": "#FFFFFF",
+              "name": "CS More"
+            }
+          ]
+        },
+        {
+          "name": "Footer",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "Page",
+      "path": "/careers",
+      "sections": [
+        {
+          "name": "nav",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Jobs",
+          "anchors": [],
+          "text": [
+            {
+              "text": "Join the growth crew.",
+              "tag": "h1"
+            },
+            {
+              "text": "Open roles at a small, senior team of designers, developers and marketers helping B2B SaaS and AI brands get found, understood and chosen.",
+              "tag": "p"
+            },
+            {
+              "text": "Categories",
+              "tag": "h3"
+            },
+            {
+              "text": "Apply now",
+              "tag": "p"
+            }
+          ],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Footer 2",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "name": "Swyftflo Case Study",
+      "path": "/work/swyftflo",
+      "sections": [
+        {
+          "name": "nav",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        },
+        {
+          "name": "Hero",
+          "anchors": [],
+          "text": [
+            {
+              "text": "CLIENT NAME:",
+              "tag": "p"
+            },
+            {
+              "text": "SWYFTFLO",
+              "tag": "p"
+            },
+            {
+              "text": "DELIVERABLES:",
+              "tag": "p"
+            },
+            {
+              "text": "PRODUCT DESIGN",
+              "tag": "p"
+            },
+            {
+              "text": "AI PLATFORM",
+              "tag": "p"
+            },
+            {
+              "text": "WEB APP",
+              "tag": "p"
+            },
+            {
+              "text": "Visit website",
+              "tag": "p"
+            },
+            {
+              "text": "↗",
+              "tag": "p"
+            }
+          ],
+          "media": [
+            {
+              "file": "RrxfB5EhIULy4FGxf1QmDIeI.jpg",
+              "name": "Hero"
+            }
+          ],
+          "links": []
+        },
+        {
+          "name": "Brand",
+          "anchors": [],
+          "text": [
+            {
+              "text": "Swyftflo is an AI-native transport management platform that turns a single prompt into a fully planned distribution job, with loads built, trucks matched, routes optimised and carriers contracted in one flow.",
+              "tag": "p"
+            },
+            {
+              "text": "Plan, assign, contract and track every load from one conversational workspace built for logistics teams.",
+              "tag": "p"
+            },
+            {
+              "text": "A faster, smarter way to move freight, with far less manual planning and full visibility from first order to final delivery.",
+              "tag": "p"
+            },
+            {
+              "text": "2025",
+              "tag": "p"
+            },
+            {
+              "text": "Accent Color",
+              "tag": "p"
+            },
+            {
+              "text": "Purple",
+              "tag": "p"
+            },
+            {
+              "text": "RGB",
+              "tag": "p"
+            },
+            {
+              "text": "111, 104, 185",
+              "tag": "p"
+            },
+            {
+              "text": "HEX",
+              "tag": "p"
+            },
+            {
+              "text": "6F68B9",
+              "tag": "p"
+            },
+            {
+              "text": "Core Color",
+              "tag": "p"
+            },
+            {
+              "text": "Mist",
+              "tag": "p"
+            },
+            {
+              "text": "RGB",
+              "tag": "p"
+            },
+            {
+              "text": "245, 246, 250",
+              "tag": "p"
+            },
+            {
+              "text": "HEX",
+              "tag": "p"
+            },
+            {
+              "text": "F5F6FA",
+              "tag": "p"
+            },
+            {
+              "text": "Core Color",
+              "tag": "p"
+            },
+            {
+              "text": "Navy",
+              "tag": "p"
+            },
+            {
+              "text": "RGB",
+              "tag": "p"
+            },
+            {
+              "text": "15, 23, 42",
+              "tag": "p"
+            },
+            {
+              "text": "HEX",
+              "tag": "p"
+            },
+            {
+              "text": "0F172A",
+              "tag": "p"
+            },
+            {
+              "text": "Inter",
+              "tag": "p"
+            },
+            {
+              "text": "ABCDEFGHIJKLMN\nOPQRSTUVWXYZ",
+              "tag": "p"
+            },
+            {
+              "text": "abcdefghijklmn\nopqrstuvwxyz",
+              "tag": "p"
+            },
+            {
+              "text": "0123456789!@#$%&?",
+              "tag": "p"
+            }
+          ],
+          "media": [
+            {
+              "file": "1TnuZdUOEfP5Egi4yfuHSC292w.png",
+              "name": "Swyftflo logo"
+            },
+            {
+              "file": "dtUGkYTTE154iNBgYUo0LrWonG0.jpg",
+              "name": "Construction"
+            }
+          ],
+          "links": []
+        },
+        {
+          "name": "Gallery Light",
+          "anchors": [],
+          "text": [],
+          "media": [
+            {
+              "file": "UWDOCXJ7OsDa7c5opR0xH0mA.jpg",
+              "name": "Digital twin"
+            },
+            {
+              "file": "OjuKQjIAgdX7Kr8NBAvhOthDa3E.jpg",
+              "name": "App card"
+            },
+            {
+              "file": "iHLF3QDv6V6hq1IwwwOe2LJKGc.jpg",
+              "name": "Create a Job"
+            },
+            {
+              "file": "Wm0YbxByNog5ewHeFYxszNof5KM.jpg",
+              "name": "Loads"
+            },
+            {
+              "file": "nyeh629eTeuUMIAngEpV9n8CQfQ.jpg",
+              "name": "Planning components"
+            },
+            {
+              "file": "ExSfkg326BER5hJEaH0UInLjPec.jpg",
+              "name": "Task feed"
+            },
+            {
+              "file": "5CiHvFWIndMnHjNh4noLK6f0Hk.jpg",
+              "name": "Load summary"
+            }
+          ],
+          "links": []
+        },
+        {
+          "name": "Gallery Dark",
+          "anchors": [],
+          "text": [],
+          "media": [
+            {
+              "file": "Asz7yUSzEMvs6x4qvyY9ZVhLJ9Y.jpg",
+              "name": "Screens"
+            },
+            {
+              "file": "M3UGcDzivnBWFuikHvMFfDBgJYY.jpg",
+              "name": "Quotations"
+            },
+            {
+              "file": "R4OFWcuEG0EIjWth8osHQWFtGk.jpg",
+              "name": "Task feed widget"
+            },
+            {
+              "file": "bvTRHUFpAKeRHxHdMFmuOfmxsU.jpg",
+              "name": "Integrations"
+            },
+            {
+              "file": "VIoi94IZ5KcgMrOTcqncszrMY1I.jpg",
+              "name": "Route map"
+            },
+            {
+              "file": "OxiTGDzBLrmXnWIcDsHdtRv4jR0.jpg",
+              "name": "Route setup"
+            },
+            {
+              "file": "xDcRiJV10WjD1zTZHTXljvKOOE.jpg",
+              "name": "Transport plan"
+            }
+          ],
+          "links": []
+        },
+        {
+          "name": "More case studies",
+          "anchors": [],
+          "text": [
+            {
+              "text": "More",
+              "tag": "h2"
+            },
+            {
+              "text": "case studies",
+              "tag": "h2"
+            },
+            {
+              "text": "Explore how we partner with ambitious teams",
+              "tag": "p"
+            },
+            {
+              "text": "AI Travel Ops",
+              "tag": "p"
+            },
+            {
+              "text": "↗",
+              "tag": "p"
+            },
+            {
+              "text": "Fintech · Payments",
+              "tag": "p"
+            },
+            {
+              "text": "↗",
+              "tag": "p"
+            },
+            {
+              "text": "Have a product that needs to move faster?",
+              "tag": "h2"
+            },
+            {
+              "text": "We design and ship AI products like Swyftflo, from first prompt to production.",
+              "tag": "p"
+            }
+          ],
+          "media": [
+            {
+              "file": "0XJgBKpQ37IIBQgTk0K7QbFKC2s.jpg",
+              "name": "Alras"
+            },
+            {
+              "file": "40LQaPYgr7OomLTfmt5XsIu6wDo.png",
+              "name": "Logo"
+            },
+            {
+              "file": "IsJYatNgV1nYpueAMnCK5GzqZFc.png",
+              "name": "Kintsugi"
+            },
+            {
+              "file": "OAoIuEfv0MnkvB7Ra78e4WaY.png",
+              "name": "Logo"
+            },
+            {
+              "file": "LKt66n2tLzG2Hm7MaAyoURMhEuI.jpg",
+              "name": "Backdrop"
+            }
+          ],
+          "links": [
+            {
+              "url": "https://cal.com",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "name": "Footer",
+          "anchors": [],
+          "text": [],
+          "media": [],
+          "links": []
+        }
+      ],
+      "metadata": {}
+    }
+  ],
+  "collectionInventory": [
+    {
+      "id": "aJXMJ7YD_",
+      "name": "Work-Single",
+      "count": 3
+    },
+    {
+      "id": "pHzYQo_rG",
+      "name": "Projects",
+      "count": 4
+    },
+    {
+      "id": "vrbg6OhHC",
+      "name": "project single",
+      "count": 7
+    },
+    {
+      "id": "b2wuyVy9v",
+      "name": "case study",
+      "count": 3
+    },
+    {
+      "id": "AgkzsKCF7",
+      "name": "Work",
+      "count": 6
+    },
+    {
+      "id": "tO_GsYGny",
+      "name": "Blog",
+      "count": 4
+    },
+    {
+      "id": "lmatpnCp9",
+      "name": "Blog author",
+      "count": 3
+    },
+    {
+      "id": "inu791J09",
+      "name": "Case Study",
+      "count": 6
+    },
+    {
+      "id": "fyh4AoRR8",
+      "name": "Projects",
+      "count": 8
+    },
+    {
+      "id": "xEwVIWYOY",
+      "name": "Showreel",
+      "count": 8
+    },
+    {
+      "id": "YpmJlaWfS",
+      "name": "Jobs",
+      "count": 6
+    }
+  ],
+  "brand": [
+    {
+      "name": "Nav Bar",
+      "text": [],
+      "links": [],
+      "assets": [
+        {
+          "name": null,
+          "value": "data:framer/asset-reference,yHp2RDPFzvdGQOiMFWff7yBPk.png?originalFilename=Frame+11+%285%29.png&width=728&height=273"
+        }
+      ]
+    },
+    {
+      "name": "Logo",
+      "text": [],
+      "links": [],
+      "assets": [
+        {
+          "name": "Veloxthemes-logo",
+          "value": "data:framer/asset-reference,PlaS85xbwGcg1ObtdSqZVIW5JW0.png?originalFilename=Frame+11+%284%29.png&preferredSize=auto&width=748&height=182"
+        }
+      ]
+    },
+    {
+      "name": "Footer 2",
+      "text": [
+        "fanitylabs",
+        "Get found",
+        "Websites & landing pages",
+        "SEO & AI search",
+        "Paid ads",
+        "Content & email",
+        "Get understood",
+        "Positioning & messaging",
+        "Brand identity",
+        "Launch & product videos",
+        "Sales & pitch decks",
+        "Get chosen",
+        "Product UX & UI design",
+        "Onboarding & activation",
+        "AI MVP design",
+        "Design systems",
+        "Contact",
+        "tushan@fanitylabs.com",
+        "LinkedIn",
+        "X",
+        "Instagram",
+        "Industries",
+        "AI & machine learning",
+        "Supply chain & logistics",
+        "Energy & climate tech",
+        "Fintech",
+        "Healthtech",
+        "Travel & mobility tech",
+        "Company",
+        "About us",
+        "Our work",
+        "Careers"
+      ],
+      "links": [],
+      "assets": []
+    },
+    {
+      "name": "Contact Drawer",
+      "text": [
+        "Book a growth call",
+        "\nTell us what you’re building.",
+        "Share a few details and we’ll set up a 30-minute call with our team. No sales pitch, just a straight conversation about your growth.",
+        "The",
+        "^",
+        "Growth",
+        "team",
+        "The Fanity team",
+        "Talk to the people doing the work",
+        "Taking calls",
+        "Name",
+        "Work email",
+        "What do you need help with?",
+        "Tell us about your project",
+        "Budget",
+        "Takes about 30 seconds. We’ll reply within a day to book your call.",
+        "We’re a good fit if",
+        "You’re a B2B SaaS or AI team with a product people pay for",
+        "Your website or messaging lags behind your product",
+        "You want design and marketing from one senior team",
+        "Or reach us:",
+        "tushan@fanitylabs.com",
+        "WhatsApp",
+        "By submitting, you agree to our Privacy Policy. We never share your details."
+      ],
+      "links": [],
+      "assets": [
+        {
+          "name": "Tushan",
+          "value": "data:framer/asset-reference,VuLSmu7dyKfB7Otjs0ZM4ayTk.png?originalFilename=image.png&width=896&height=1019"
+        },
+        {
+          "name": "Shenal",
+          "value": "data:framer/asset-reference,x2r422TjRBImAnJQcASIiWmiI.jpeg?originalFilename=WhatsApp+Image+2026-11-22+at+9.00.27+PM.jpeg&width=717&height=726"
+        },
+        {
+          "name": "Akila",
+          "value": "data:framer/asset-reference,ctPi65pofAEggpF6tzyAUcXQRY.png?originalFilename=Sharp+Three-Quarter+Portrait+with+Warm+Bokeh.png&width=1254&height=1254"
+        },
+        {
+          "name": "Sean",
+          "value": "data:framer/asset-reference,JT9kVFUeX6g52x28hKoovzJyw4.png?originalFilename=Silver+pendant+portrait+%E2%80%93+peach+background.png&width=1254&height=1254"
+        },
+        {
+          "name": "Chiradh",
+          "value": "data:framer/asset-reference,NdRWzPTMGJAuZXC40aOrsgrQLI.jpeg?originalFilename=IMG-20261121-WA0052.jpg.jpeg&width=1499&height=1503"
+        },
+        {
+          "name": "Onadie",
+          "value": "data:framer/asset-reference,nLUoprgHKX2YnOHXVBYGzGWhzog.png?originalFilename=Casual+Portrait+in+Maroon+and+Denim.png&width=718&height=674"
+        },
+        {
+          "name": "Kevin",
+          "value": "data:framer/asset-reference,je3xhWglCYycd8A4XTtv5aEAsY.jpg?originalFilename=photo-1734830268394-6c4a1f165af1%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=400&height=400"
+        },
+        {
+          "name": "Roshadi",
+          "value": "data:framer/asset-reference,hF2iiAIqqfLRbBuXVw7c4dqYbXI.png?originalFilename=Screenshot+2026-11-30+at+20.36.24.png&width=450&height=410"
+        },
+        {
+          "name": "Sasiru",
+          "value": "data:framer/asset-reference,trdXF4Z8ngaZDwRWDiPkNuoeq0.png?originalFilename=Portrait+%E2%80%93+warm+greige+background.png&width=1095&height=1437"
+        }
+      ]
+    }
+  ]
+}

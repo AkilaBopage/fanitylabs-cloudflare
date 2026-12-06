@@ -1,0 +1,2053 @@
+{
+  "alras": {
+    "CSHero": {
+      "clientName": "Alras",
+      "deliverables": "AI transformation, Workflow automation",
+      "heroImage": "data:framer/asset-reference,JTHmPTDb4mMvmkNylyh8g9ZM.jpg?originalFilename=alras-ui-itinerary.jpg&width=2008&height=1254",
+      "heroVideo": "https://framerusercontent.com/assets/bzcEz4ZXcMvJ1vkyxG0xPk13eUU.mp4",
+      "statement": "Alras is a travel & holidays company defining the future of business travel, and we led its AI transformation.",
+      "col1": "Mapped every manual workflow across bookings, operations and customer support to find where AI could take the load.",
+      "col2": "Deployed AI across those workflows so the Alras team moves faster and spends more time with travellers.",
+      "websiteUrl": "",
+      "textColor": "#fff",
+      "bgTop": "#071029",
+      "bgMid": "#12306E",
+      "bgBottom": "#2A5BD6",
+      "glow": "rgba(120,160,255,.55)",
+      "tiltX": 8,
+      "tiltY": -10,
+      "sideWord": "Alras",
+      "sideSize": 170,
+      "sideColor": "rgba(255, 255, 255, 0.3)",
+      "sideWeight": 500,
+      "sideImage": "data:framer/asset-reference,1e0awyQZt3Kag6NIYSaiwaEa8E.png?originalFilename=alras-wordmark-vertical-vector.png&width=1170&height=3000",
+      "sideOpacity": 0.3
+    },
+    "CSIntro": {
+      "eyebrow": "Travel Tech · AI Transformation",
+      "headline1": "Business travel,",
+      "headline2": "rebuilt around AI.",
+      "sub": "From the first trip request to the final invoice, we brought AI into the work that used to run on emails, spreadsheets and calls.",
+      "leftTitle": "New trip request",
+      "leftRows": [
+        {
+          "value": "Route|Colombo → Dubai",
+          "type": "string"
+        },
+        {
+          "value": "Travellers|4",
+          "type": "string"
+        },
+        {
+          "value": "Dates|12–15 Mar",
+          "type": "string"
+        },
+        {
+          "value": "Status|Quoted by AI|ok",
+          "type": "string"
+        }
+      ],
+      "rightTitle": "Operations queue",
+      "rightRows": [
+        {
+          "value": "Flight options|Ready|ok",
+          "type": "string"
+        },
+        {
+          "value": "Hotel hold|Confirmed|ok",
+          "type": "string"
+        },
+        {
+          "value": "Visa check|In progress",
+          "type": "string"
+        },
+        {
+          "value": "Invoice|Sent|ok",
+          "type": "string"
+        },
+        {
+          "value": "Traveller update|Delivered|ok",
+          "type": "string"
+        }
+      ],
+      "c1Title": "About Client",
+      "c1Body": "Alras is a travel & holidays company focused on business travel, defining what corporate trips look like in the AI era.",
+      "c2Title": "Problem Statement",
+      "c2Body": "Bookings, operations and support ran on manual back-and-forth, so every trip carried hours of admin before anyone travelled.",
+      "c3Title": "Our Solution",
+      "c3Body": "We mapped the manual workflows, then deployed AI across bookings, operations and customer support.",
+      "bg": "#FFFFFF",
+      "accent": "#2D5BD7",
+      "g1": "#2D5BD7",
+      "g2": "#6A7BFF",
+      "g3": "#38B6FF"
+    },
+    "CSBento": {
+      "logo": "data:framer/asset-reference,jc5tQIKgrRPl2g0BJXGDim4F0.png?originalFilename=alras-logo-mono.png&width=1366&height=463",
+      "quote": "“Add a short quote from the Alras team about the AI transformation here.”",
+      "name": "Client name",
+      "role": "Role at Alras",
+      "metricLabel": "Workflows on AI",
+      "metricValue": "Add result",
+      "gauge": 72,
+      "gaugeColor": "#3FB950",
+      "qTop": "#4C7BEA",
+      "qBottom": "#1B3A9E",
+      "bg": "#FFFFFF"
+    },
+    "CSImageCard": {
+      "image": "data:framer/asset-reference,oeEdjF9DNYZOJ7nrGQTFKHNNE.jpg?originalFilename=alras-ui-hotel-detail.jpg&width=2008&height=1254",
+      "height": 885,
+      "fill": "#E9EDF8",
+      "bg": "#FFFFFF"
+    },
+    "CSSlideGallery": {
+      "images": [
+        {
+          "value": "data:framer/asset-reference,JTHmPTDb4mMvmkNylyh8g9ZM.jpg?originalFilename=alras-ui-itinerary.jpg&width=2008&height=1254",
+          "type": "image"
+        },
+        {
+          "value": "data:framer/asset-reference,oeEdjF9DNYZOJ7nrGQTFKHNNE.jpg?originalFilename=alras-ui-hotel-detail.jpg&width=2008&height=1254",
+          "type": "image"
+        },
+        {
+          "value": "data:framer/asset-reference,UYrW5cD6zB0MywH9gK9txt43vFg.jpg?originalFilename=alras-ui-account-itinerary.jpg&width=2008&height=1254",
+          "type": "image"
+        },
+        {
+          "value": "data:framer/asset-reference,JTHmPTDb4mMvmkNylyh8g9ZM.jpg?originalFilename=alras-ui-itinerary.jpg&width=2008&height=1254",
+          "type": "image"
+        },
+        {
+          "value": "data:framer/asset-reference,oeEdjF9DNYZOJ7nrGQTFKHNNE.jpg?originalFilename=alras-ui-hotel-detail.jpg&width=2008&height=1254",
+          "type": "image"
+        }
+      ],
+      "videos": [
+        {
+          "value": "https://framerusercontent.com/assets/bzcEz4ZXcMvJ1vkyxG0xPk13eUU.mp4",
+          "type": "string"
+        },
+        {
+          "value": "https://framerusercontent.com/assets/yyzuQj0uJNw2u3PRHi5HZ5GXSxo.mp4",
+          "type": "string"
+        },
+        {
+          "value": "",
+          "type": "string"
+        },
+        {
+          "value": "https://framerusercontent.com/assets/xYUWZKU7HrNCNNzcUgqxtIBCbcA.mp4",
+          "type": "string"
+        },
+        {
+          "value": "",
+          "type": "string"
+        }
+      ],
+      "travel": 576,
+      "width": 860,
+      "radius": 28,
+      "bezel": "#111318",
+      "bg": "#FFFFFF"
+    },
+    "CSPlatforms": {
+      "h1": "AI across every",
+      "h2": "part of the trip",
+      "sub": "One AI layer working across bookings, operations and customer support.",
+      "items": [
+        {
+          "value": "Flights|plane",
+          "type": "string"
+        },
+        {
+          "value": "Hotels|hotel",
+          "type": "string"
+        },
+        {
+          "value": "Visas|passport",
+          "type": "string"
+        },
+        {
+          "value": "Itineraries|calendar",
+          "type": "string"
+        },
+        {
+          "value": "Support|chat",
+          "type": "string"
+        },
+        {
+          "value": "Invoicing|card",
+          "type": "string"
+        },
+        {
+          "value": "Reporting|chart",
+          "type": "string"
+        }
+      ],
+      "accent": "#2D5BD7",
+      "iconColor": "#1B3A9E",
+      "bg": "#FFFFFF"
+    },
+    "CSWatermark": {
+      "word": "Alras",
+      "screen": "data:framer/asset-reference,oeEdjF9DNYZOJ7nrGQTFKHNNE.jpg?originalFilename=alras-ui-hotel-detail.jpg&width=2008&height=1254",
+      "video": "https://framerusercontent.com/assets/yyzuQj0uJNw2u3PRHi5HZ5GXSxo.mp4",
+      "wordColor": "rgba(45,91,215,0.12)",
+      "band1": "#BFD0FF",
+      "band2": "#2A5BD6",
+      "bg": "#FFFFFF"
+    },
+    "CSMore": {
+      "title1": "More",
+      "title2": "case studies",
+      "sub": "Explore how we partner with SaaS teams",
+      "n1": "Swyftflo",
+      "s1": "Supply chain AI",
+      "l1": "data:framer/asset-reference,mYMwhDJ1luaAtNdVYvKkTOJjQ.png?originalFilename=zHfZY3XGmMTrVAuZyiuU2dnyBQ.png&width=982&height=243",
+      "im1": "data:framer/asset-reference,DNqOYeUJjqZeYWxHQNvFBAHkK4E.jpg?originalFilename=swyftflo-site-hero.jpg&width=1440&height=900",
+      "d1": false,
+      "n2": "Kintsugi",
+      "s2": "Fintech app",
+      "l2": "data:framer/asset-reference,SjE3EkaxBoDb1eqjLygcMoqoh2A.png?originalFilename=kintsugi-app-icon.png&width=512&height=512",
+      "im2": "data:framer/asset-reference,VtFg5Fr9Xcn8HeYN7wyxC6hJV44.jpg?originalFilename=kintsugi-watch-reel.jpg&width=1080&height=1920",
+      "d2": true,
+      "bg": "#FFFFFF",
+      "k1": "/work/swyftflo",
+      "k2": "/case-studies/kintsugi"
+    }
+  },
+  "swyftflo": {
+    "id": "KmCLncSqK",
+    "name": "Desktop",
+    "type": "FrameNode",
+    "visible": true,
+    "width": "1440px",
+    "height": "auto",
+    "layout": "stack",
+    "stackDirection": "vertical",
+    "stackAlignment": "center",
+    "stackDistribution": "start",
+    "left": "0px",
+    "top": "0px",
+    "gap": "0px",
+    "padding": "0px",
+    "fill": "rgb(255,255,255)",
+    "opacity": 1,
+    "overflow": "clip",
+    "children": [
+      {
+        "id": "jKkNZnthA",
+        "name": "Hero",
+        "type": "FrameNode",
+        "visible": true,
+        "width": "1fr",
+        "height": "900px",
+        "position": "relative",
+        "fill": "data:framer/asset-reference,RrxfB5EhIULy4FGxf1QmDIeI.jpg?originalFilename=swyftflo-hero.jpg&width=2880&height=1800",
+        "opacity": 1,
+        "overflow": "clip",
+        "children": [
+          {
+            "id": "UmNlVmcHP",
+            "name": "Client",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "auto",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "horizontal",
+            "stackAlignment": "center",
+            "stackDistribution": "start",
+            "left": "40px",
+            "top": "200px",
+            "gap": "12px",
+            "padding": "0px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "DtgWofJOO",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "13px",
+                "lineHeight": "1.3em",
+                "letterSpacing": "0.02em",
+                "textColor": "rgba(255, 255, 255, 0.6)",
+                "fontWeight": 500,
+                "text": "CLIENT NAME:",
+                "copy": "CLIENT NAME:"
+              },
+              {
+                "id": "uKN2TT5dk",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "13px",
+                "lineHeight": "1.3em",
+                "letterSpacing": "0.02em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 500,
+                "text": "SWYFTFLO",
+                "copy": "SWYFTFLO"
+              }
+            ]
+          },
+          {
+            "id": "EE7Ur3Oz8",
+            "name": "Deliverables",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "auto",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "horizontal",
+            "stackAlignment": "center",
+            "stackDistribution": "start",
+            "top": "200px",
+            "right": "40px",
+            "gap": "20px",
+            "padding": "0px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "NOUwdTn_1",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "13px",
+                "lineHeight": "1.3em",
+                "letterSpacing": "0.02em",
+                "textColor": "rgba(255, 255, 255, 0.6)",
+                "fontWeight": 500,
+                "text": "DELIVERABLES:",
+                "copy": "DELIVERABLES:"
+              },
+              {
+                "id": "LvODvrMXs",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "13px",
+                "lineHeight": "1.3em",
+                "letterSpacing": "0.02em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 500,
+                "text": "PRODUCT DESIGN",
+                "copy": "PRODUCT DESIGN"
+              },
+              {
+                "id": "KGm9twxAI",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "13px",
+                "lineHeight": "1.3em",
+                "letterSpacing": "0.02em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 500,
+                "text": "AI PLATFORM",
+                "copy": "AI PLATFORM"
+              },
+              {
+                "id": "rsluA8d43",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "13px",
+                "lineHeight": "1.3em",
+                "letterSpacing": "0.02em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 500,
+                "text": "WEB APP",
+                "copy": "WEB APP"
+              }
+            ]
+          },
+          {
+            "id": "bFE7NNej_",
+            "name": "Visit website",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "auto",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "horizontal",
+            "stackAlignment": "center",
+            "stackDistribution": "start",
+            "right": "40px",
+            "bottom": "36px",
+            "gap": "8px",
+            "padding": "10px 16px 10px 16px",
+            "fill": "rgba(12,12,20,0.62)",
+            "opacity": 1,
+            "link": {
+              "href": "https://swyftflo.ai",
+              "openInNewTab": true,
+              "smoothScroll": false,
+              "rel": ""
+            },
+            "children": [
+              {
+                "id": "ByNts8kW8",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "13px",
+                "lineHeight": "1.3em",
+                "letterSpacing": "0.02em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 500,
+                "text": "Visit website",
+                "copy": "Visit website"
+              },
+              {
+                "id": "M_0azOoiB",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "14px",
+                "lineHeight": "1.3em",
+                "letterSpacing": "0.02em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 500,
+                "text": "↗",
+                "copy": "↗"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Oho18V0pg",
+        "name": "Brand",
+        "type": "FrameNode",
+        "visible": true,
+        "width": "1fr",
+        "height": "auto",
+        "layout": "stack",
+        "stackDirection": "vertical",
+        "stackAlignment": "center",
+        "stackDistribution": "start",
+        "position": "relative",
+        "gap": "0px",
+        "padding": "72px 0px 24px 0px",
+        "fill": "rgb(111,104,185)",
+        "opacity": 1,
+        "children": [
+          {
+            "id": "hUDNuz5dr",
+            "name": "Intro",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "vertical",
+            "stackAlignment": "start",
+            "stackDistribution": "start",
+            "position": "relative",
+            "gap": "0px",
+            "padding": "0px 24px 0px 24px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "LY8sWDXvb",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "auto",
+                "maxWidth": "1340px",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "52px",
+                "lineHeight": "1.15em",
+                "letterSpacing": "-0.035em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 500,
+                "text": "Swyftflo is an AI-native transport management platform that turns a single prompt into a fully planned distribution job, with loads built, trucks matched, routes optimised and carriers contracted in one flow.",
+                "copy": "Swyftflo is an AI-native transport management platform that turns a single prompt into a fully planned distribution job, with loads built, trucks matched, routes optimised and carriers contracted in one flow."
+              }
+            ]
+          },
+          {
+            "id": "SXJV2CCU1",
+            "name": "Columns",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "horizontal",
+            "stackAlignment": "start",
+            "stackDistribution": "start",
+            "position": "relative",
+            "gap": "84px",
+            "padding": "140px 24px 0px 24px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "QGCxcIKwR",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "440px",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "15px",
+                "lineHeight": "1.5em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 400,
+                "text": "Plan, assign, contract and track every load from one conversational workspace built for logistics teams.",
+                "copy": "Plan, assign, contract and track every load from one conversational workspace built for logistics teams."
+              },
+              {
+                "id": "QpSYRHTvb",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "480px",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "15px",
+                "lineHeight": "1.5em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 400,
+                "text": "A faster, smarter way to move freight, with far less manual planning and full visibility from first order to final delivery.",
+                "copy": "A faster, smarter way to move freight, with far less manual planning and full visibility from first order to final delivery."
+              }
+            ]
+          },
+          {
+            "id": "qjQP3iXqV",
+            "name": "Logo row",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "horizontal",
+            "stackAlignment": "center",
+            "stackDistribution": "space-between",
+            "position": "relative",
+            "gap": "0px",
+            "padding": "300px 24px 64px 24px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "pstBHeOA5",
+                "name": "Swyftflo logo",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "110px",
+                "height": "26px",
+                "position": "relative",
+                "fill": "data:framer/asset-reference,1TnuZdUOEfP5Egi4yfuHSC292w.png?originalFilename=4fUyPCUrKDseNEWxxJMjjQXMbtA.png&width=1033&height=243",
+                "opacity": 1
+              },
+              {
+                "id": "kaSzN3tZC",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "15px",
+                "lineHeight": "1.5em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 400,
+                "text": "2025",
+                "copy": "2025"
+              }
+            ]
+          },
+          {
+            "id": "IlY393cFo",
+            "name": "Construction",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "720px",
+            "layout": "stack",
+            "stackDirection": "vertical",
+            "stackAlignment": "start",
+            "stackDistribution": "start",
+            "position": "relative",
+            "gap": "0px",
+            "padding": "0px",
+            "fill": "data:framer/asset-reference,dtUGkYTTE154iNBgYUo0LrWonG0.jpg?originalFilename=swyftflo-grid.jpg&width=2880&height=1440",
+            "opacity": 1
+          },
+          {
+            "id": "zTQjiUXSC",
+            "name": "Style guide",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "vertical",
+            "stackAlignment": "start",
+            "stackDistribution": "start",
+            "position": "relative",
+            "gap": "16px",
+            "padding": "40px 24px 0px 24px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "Fl_yFrV5F",
+                "name": "Colours",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "300px",
+                "layout": "stack",
+                "stackDirection": "horizontal",
+                "stackAlignment": "start",
+                "stackDistribution": "start",
+                "position": "relative",
+                "gap": "16px",
+                "padding": "0px",
+                "opacity": 1,
+                "children": [
+                  {
+                    "id": "KmMc9DtCl",
+                    "name": "Purple",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "300px",
+                    "height": "1fr",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "space-between",
+                    "position": "relative",
+                    "gap": "0px",
+                    "padding": "32px",
+                    "fill": "rgba(255,255,255,0)",
+                    "opacity": 1,
+                    "children": [
+                      {
+                        "id": "gErkVD51u",
+                        "name": "Top",
+                        "type": "FrameNode",
+                        "visible": true,
+                        "width": "1fr",
+                        "height": "auto",
+                        "layout": "stack",
+                        "stackDirection": "vertical",
+                        "stackAlignment": "start",
+                        "stackDistribution": "start",
+                        "position": "relative",
+                        "gap": "2px",
+                        "padding": "0px",
+                        "opacity": 1,
+                        "children": [
+                          {
+                            "id": "qIDKCRf4R",
+                            "type": "RichTextNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "position": "relative",
+                            "opacity": 1,
+                            "fontSize": "13px",
+                            "lineHeight": "1.45em",
+                            "textColor": "rgb(255, 255, 255)",
+                            "fontWeight": 400,
+                            "text": "Accent Color",
+                            "copy": "Accent Color"
+                          },
+                          {
+                            "id": "rWdBJn1Q1",
+                            "type": "RichTextNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "position": "relative",
+                            "opacity": 1,
+                            "fontSize": "13px",
+                            "lineHeight": "1.45em",
+                            "textColor": "rgb(255, 255, 255)",
+                            "fontWeight": 400,
+                            "text": "Purple",
+                            "copy": "Purple"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "Is87N3cB_",
+                        "name": "Values",
+                        "type": "FrameNode",
+                        "visible": true,
+                        "width": "auto",
+                        "height": "auto",
+                        "layout": "stack",
+                        "stackDirection": "vertical",
+                        "stackAlignment": "start",
+                        "stackDistribution": "start",
+                        "position": "relative",
+                        "gap": "6px",
+                        "padding": "0px",
+                        "opacity": 1,
+                        "children": [
+                          {
+                            "id": "HXPeLYcFZ",
+                            "name": "RGB",
+                            "type": "FrameNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "layout": "stack",
+                            "stackDirection": "horizontal",
+                            "stackAlignment": "start",
+                            "stackDistribution": "start",
+                            "position": "relative",
+                            "gap": "40px",
+                            "padding": "0px",
+                            "opacity": 1,
+                            "children": [
+                              {
+                                "id": "zDXMPVlv2",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "30px",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 0.55,
+                                "fontSize": "11px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(255, 255, 255)",
+                                "fontWeight": 400,
+                                "text": "RGB",
+                                "copy": "RGB"
+                              },
+                              {
+                                "id": "oKr07OZhL",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "auto",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 1,
+                                "fontSize": "12px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(255, 255, 255)",
+                                "fontWeight": 400,
+                                "text": "111, 104, 185",
+                                "copy": "111, 104, 185"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "Jnp8DM373",
+                            "name": "HEX",
+                            "type": "FrameNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "layout": "stack",
+                            "stackDirection": "horizontal",
+                            "stackAlignment": "start",
+                            "stackDistribution": "start",
+                            "position": "relative",
+                            "gap": "40px",
+                            "padding": "0px",
+                            "opacity": 1,
+                            "children": [
+                              {
+                                "id": "kX_5aPEtz",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "30px",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 0.55,
+                                "fontSize": "11px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(255, 255, 255)",
+                                "fontWeight": 400,
+                                "text": "HEX",
+                                "copy": "HEX"
+                              },
+                              {
+                                "id": "zOnqcjNVd",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "auto",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 1,
+                                "fontSize": "12px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(255, 255, 255)",
+                                "fontWeight": 400,
+                                "text": "6F68B9",
+                                "copy": "6F68B9"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "grqv_EDxm",
+                    "name": "Mist",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "344px",
+                    "height": "1fr",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "space-between",
+                    "position": "relative",
+                    "gap": "0px",
+                    "padding": "32px",
+                    "fill": "rgb(245,246,250)",
+                    "opacity": 1,
+                    "children": [
+                      {
+                        "id": "ec1h574We",
+                        "name": "Top",
+                        "type": "FrameNode",
+                        "visible": true,
+                        "width": "1fr",
+                        "height": "auto",
+                        "layout": "stack",
+                        "stackDirection": "vertical",
+                        "stackAlignment": "start",
+                        "stackDistribution": "start",
+                        "position": "relative",
+                        "gap": "2px",
+                        "padding": "0px",
+                        "opacity": 1,
+                        "children": [
+                          {
+                            "id": "Dxvuh5uBi",
+                            "type": "RichTextNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "position": "relative",
+                            "opacity": 1,
+                            "fontSize": "13px",
+                            "lineHeight": "1.45em",
+                            "textColor": "rgb(15, 23, 42)",
+                            "fontWeight": 400,
+                            "text": "Core Color",
+                            "copy": "Core Color"
+                          },
+                          {
+                            "id": "VLXjZad0u",
+                            "type": "RichTextNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "position": "relative",
+                            "opacity": 1,
+                            "fontSize": "13px",
+                            "lineHeight": "1.45em",
+                            "textColor": "rgb(15, 23, 42)",
+                            "fontWeight": 400,
+                            "text": "Mist",
+                            "copy": "Mist"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "PcQbhBnA8",
+                        "name": "Values",
+                        "type": "FrameNode",
+                        "visible": true,
+                        "width": "auto",
+                        "height": "auto",
+                        "layout": "stack",
+                        "stackDirection": "vertical",
+                        "stackAlignment": "start",
+                        "stackDistribution": "start",
+                        "position": "relative",
+                        "gap": "6px",
+                        "padding": "0px",
+                        "opacity": 1,
+                        "children": [
+                          {
+                            "id": "eNaq5oNQm",
+                            "name": "RGB",
+                            "type": "FrameNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "layout": "stack",
+                            "stackDirection": "horizontal",
+                            "stackAlignment": "start",
+                            "stackDistribution": "start",
+                            "position": "relative",
+                            "gap": "40px",
+                            "padding": "0px",
+                            "opacity": 1,
+                            "children": [
+                              {
+                                "id": "L94fr9HTt",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "30px",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 0.55,
+                                "fontSize": "11px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(15, 23, 42)",
+                                "fontWeight": 400,
+                                "text": "RGB",
+                                "copy": "RGB"
+                              },
+                              {
+                                "id": "JHgxwQNnk",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "auto",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 1,
+                                "fontSize": "12px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(15, 23, 42)",
+                                "fontWeight": 400,
+                                "text": "245, 246, 250",
+                                "copy": "245, 246, 250"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "mlbIRgIye",
+                            "name": "HEX",
+                            "type": "FrameNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "layout": "stack",
+                            "stackDirection": "horizontal",
+                            "stackAlignment": "start",
+                            "stackDistribution": "start",
+                            "position": "relative",
+                            "gap": "40px",
+                            "padding": "0px",
+                            "opacity": 1,
+                            "children": [
+                              {
+                                "id": "N_KgQKNdC",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "30px",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 0.55,
+                                "fontSize": "11px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(15, 23, 42)",
+                                "fontWeight": 400,
+                                "text": "HEX",
+                                "copy": "HEX"
+                              },
+                              {
+                                "id": "cB3sUNB1a",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "auto",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 1,
+                                "fontSize": "12px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(15, 23, 42)",
+                                "fontWeight": 400,
+                                "text": "F5F6FA",
+                                "copy": "F5F6FA"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "o__NQhlZb",
+                    "name": "Navy",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "1fr",
+                    "height": "1fr",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "space-between",
+                    "position": "relative",
+                    "gap": "0px",
+                    "padding": "32px",
+                    "fill": "rgb(15,23,42)",
+                    "opacity": 1,
+                    "children": [
+                      {
+                        "id": "YLbPgBUMq",
+                        "name": "Top",
+                        "type": "FrameNode",
+                        "visible": true,
+                        "width": "1fr",
+                        "height": "auto",
+                        "layout": "stack",
+                        "stackDirection": "vertical",
+                        "stackAlignment": "start",
+                        "stackDistribution": "start",
+                        "position": "relative",
+                        "gap": "2px",
+                        "padding": "0px",
+                        "opacity": 1,
+                        "children": [
+                          {
+                            "id": "ADH_RNSK9",
+                            "type": "RichTextNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "position": "relative",
+                            "opacity": 1,
+                            "fontSize": "13px",
+                            "lineHeight": "1.45em",
+                            "textColor": "rgb(255, 255, 255)",
+                            "fontWeight": 400,
+                            "text": "Core Color",
+                            "copy": "Core Color"
+                          },
+                          {
+                            "id": "xFkcOLOfp",
+                            "type": "RichTextNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "position": "relative",
+                            "opacity": 1,
+                            "fontSize": "13px",
+                            "lineHeight": "1.45em",
+                            "textColor": "rgb(255, 255, 255)",
+                            "fontWeight": 400,
+                            "text": "Navy",
+                            "copy": "Navy"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "uzzRnv_rJ",
+                        "name": "Values",
+                        "type": "FrameNode",
+                        "visible": true,
+                        "width": "auto",
+                        "height": "auto",
+                        "layout": "stack",
+                        "stackDirection": "vertical",
+                        "stackAlignment": "start",
+                        "stackDistribution": "start",
+                        "position": "relative",
+                        "gap": "6px",
+                        "padding": "0px",
+                        "opacity": 1,
+                        "children": [
+                          {
+                            "id": "xNYSc38RP",
+                            "name": "RGB",
+                            "type": "FrameNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "layout": "stack",
+                            "stackDirection": "horizontal",
+                            "stackAlignment": "start",
+                            "stackDistribution": "start",
+                            "position": "relative",
+                            "gap": "40px",
+                            "padding": "0px",
+                            "opacity": 1,
+                            "children": [
+                              {
+                                "id": "ogXStHeZ1",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "30px",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 0.55,
+                                "fontSize": "11px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(255, 255, 255)",
+                                "fontWeight": 400,
+                                "text": "RGB",
+                                "copy": "RGB"
+                              },
+                              {
+                                "id": "wvbF3r7ry",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "auto",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 1,
+                                "fontSize": "12px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(255, 255, 255)",
+                                "fontWeight": 400,
+                                "text": "15, 23, 42",
+                                "copy": "15, 23, 42"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "kpPvcPubr",
+                            "name": "HEX",
+                            "type": "FrameNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "layout": "stack",
+                            "stackDirection": "horizontal",
+                            "stackAlignment": "start",
+                            "stackDistribution": "start",
+                            "position": "relative",
+                            "gap": "40px",
+                            "padding": "0px",
+                            "opacity": 1,
+                            "children": [
+                              {
+                                "id": "u9CKlvUv9",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "30px",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 0.55,
+                                "fontSize": "11px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(255, 255, 255)",
+                                "fontWeight": 400,
+                                "text": "HEX",
+                                "copy": "HEX"
+                              },
+                              {
+                                "id": "Sta_8e2Fb",
+                                "type": "RichTextNode",
+                                "visible": true,
+                                "width": "auto",
+                                "height": "auto",
+                                "position": "relative",
+                                "opacity": 1,
+                                "fontSize": "12px",
+                                "lineHeight": "1.45em",
+                                "textColor": "rgb(255, 255, 255)",
+                                "fontWeight": 400,
+                                "text": "0F172A",
+                                "copy": "0F172A"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Ku8eghqW1",
+                "name": "Typeface",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "180px",
+                "layout": "stack",
+                "stackDirection": "horizontal",
+                "stackAlignment": "center",
+                "stackDistribution": "space-between",
+                "position": "relative",
+                "gap": "0px",
+                "padding": "32px",
+                "opacity": 1,
+                "children": [
+                  {
+                    "id": "VM01ZPCrZ",
+                    "type": "RichTextNode",
+                    "visible": true,
+                    "width": "auto",
+                    "height": "auto",
+                    "position": "relative",
+                    "opacity": 1,
+                    "fontSize": "64px",
+                    "lineHeight": "1em",
+                    "letterSpacing": "-0.03em",
+                    "textColor": "rgb(255, 255, 255)",
+                    "fontWeight": 600,
+                    "text": "Inter",
+                    "copy": "Inter"
+                  },
+                  {
+                    "id": "W1g060O0E",
+                    "name": "Glyphs",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "auto",
+                    "height": "auto",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "position": "relative",
+                    "gap": "14px",
+                    "padding": "0px",
+                    "opacity": 1,
+                    "children": [
+                      {
+                        "id": "DJc6zKjdA",
+                        "type": "RichTextNode",
+                        "visible": true,
+                        "width": "auto",
+                        "height": "auto",
+                        "position": "relative",
+                        "opacity": 1,
+                        "fontSize": "13px",
+                        "lineHeight": "1.2em",
+                        "textColor": "rgb(255, 255, 255)",
+                        "fontWeight": 400,
+                        "text": "ABCDEFGHIJKLMN\nOPQRSTUVWXYZ",
+                        "copy": "ABCDEFGHIJKLMN\nOPQRSTUVWXYZ"
+                      },
+                      {
+                        "id": "ndfXo0ivL",
+                        "type": "RichTextNode",
+                        "visible": true,
+                        "width": "auto",
+                        "height": "auto",
+                        "position": "relative",
+                        "opacity": 1,
+                        "fontSize": "13px",
+                        "lineHeight": "1.2em",
+                        "textColor": "rgb(255, 255, 255)",
+                        "fontWeight": 400,
+                        "text": "abcdefghijklmn\nopqrstuvwxyz",
+                        "copy": "abcdefghijklmn\nopqrstuvwxyz"
+                      },
+                      {
+                        "id": "l4mJoVowC",
+                        "type": "RichTextNode",
+                        "visible": true,
+                        "width": "auto",
+                        "height": "auto",
+                        "position": "relative",
+                        "opacity": 1,
+                        "fontSize": "13px",
+                        "lineHeight": "1.2em",
+                        "textColor": "rgb(255, 255, 255)",
+                        "fontWeight": 400,
+                        "text": "0123456789!@#$%&?",
+                        "copy": "0123456789!@#$%&?"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Elt6C3Jvz",
+        "name": "Gallery Light",
+        "type": "FrameNode",
+        "visible": true,
+        "width": "1fr",
+        "height": "auto",
+        "layout": "stack",
+        "stackDirection": "vertical",
+        "stackAlignment": "start",
+        "stackDistribution": "start",
+        "position": "relative",
+        "gap": "16px",
+        "padding": "24px",
+        "fill": "rgb(242,242,242)",
+        "opacity": 1,
+        "children": [
+          {
+            "id": "rqayHcLqP",
+            "name": "Row 1",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "horizontal",
+            "stackAlignment": "start",
+            "stackDistribution": "start",
+            "position": "relative",
+            "gap": "16px",
+            "padding": "0px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "cmtZhpfXq",
+                "name": "Digital twin",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "688px",
+                "position": "relative",
+                "fill": "data:framer/asset-reference,UWDOCXJ7OsDa7c5opR0xH0mA.jpg?originalFilename=swyftflo-c1-truck.jpg&width=1376&height=1376",
+                "opacity": 1,
+                "overflow": "clip"
+              },
+              {
+                "id": "DOiNzfOsm",
+                "name": "App card",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "688px",
+                "position": "relative",
+                "fill": "data:framer/asset-reference,OjuKQjIAgdX7Kr8NBAvhOthDa3E.jpg?originalFilename=swyftflo-c2-app.jpg&width=1376&height=1376",
+                "opacity": 1,
+                "overflow": "clip"
+              }
+            ]
+          },
+          {
+            "id": "RCZ762HjJ",
+            "name": "Row 2",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "horizontal",
+            "stackAlignment": "start",
+            "stackDistribution": "start",
+            "position": "relative",
+            "gap": "16px",
+            "padding": "0px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "q8QpmCBQx",
+                "name": "Create a Job",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "760px",
+                "position": "relative",
+                "fill": "data:framer/asset-reference,iHLF3QDv6V6hq1IwwwOe2LJKGc.jpg?originalFilename=nCzy2B2STGrUXKK31VDJkxqsLg.jpg&width=1376&height=1520",
+                "opacity": 1,
+                "overflow": "clip"
+              },
+              {
+                "id": "UuBO31Ixw",
+                "name": "Loads",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "760px",
+                "position": "relative",
+                "fill": "data:framer/asset-reference,Wm0YbxByNog5ewHeFYxszNof5KM.jpg?originalFilename=swyftflo-c4-loads.jpg&width=1376&height=1520",
+                "opacity": 1,
+                "overflow": "clip"
+              }
+            ]
+          },
+          {
+            "id": "bbJDVs9SW",
+            "name": "Planning components",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "690px",
+            "position": "relative",
+            "fill": "data:framer/asset-reference,nyeh629eTeuUMIAngEpV9n8CQfQ.jpg?originalFilename=swyftflo-c5-collage.jpg&width=2784&height=1380",
+            "opacity": 1,
+            "overflow": "clip"
+          },
+          {
+            "id": "JBwzCjef5",
+            "name": "Row 3",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "horizontal",
+            "stackAlignment": "start",
+            "stackDistribution": "start",
+            "position": "relative",
+            "gap": "16px",
+            "padding": "0px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "i9Qpp1B2e",
+                "name": "Task feed",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "760px",
+                "position": "relative",
+                "fill": "data:framer/asset-reference,ExSfkg326BER5hJEaH0UInLjPec.jpg?originalFilename=7ol7TwyuIjIz9LU03710p83SyQ.jpg&width=1376&height=1520",
+                "opacity": 1,
+                "overflow": "clip"
+              },
+              {
+                "id": "uFJo9TioW",
+                "name": "Load summary",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "760px",
+                "position": "relative",
+                "fill": "data:framer/asset-reference,5CiHvFWIndMnHjNh4noLK6f0Hk.jpg?originalFilename=uIu0nkfZSBunrLwdJVa3PvV2ntE.jpg&width=1376&height=1520",
+                "opacity": 1,
+                "overflow": "clip"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "YCq7QRPlc",
+        "name": "Gallery Dark",
+        "type": "FrameNode",
+        "visible": true,
+        "width": "1fr",
+        "height": "auto",
+        "layout": "stack",
+        "stackDirection": "vertical",
+        "stackAlignment": "start",
+        "stackDistribution": "start",
+        "position": "relative",
+        "gap": "0px",
+        "padding": "0px 0px 24px 0px",
+        "fill": "rgb(17,17,17)",
+        "opacity": 1,
+        "children": [
+          {
+            "id": "iptZK08x4",
+            "name": "Screens",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "860px",
+            "position": "relative",
+            "fill": "data:framer/asset-reference,Asz7yUSzEMvs6x4qvyY9ZVhLJ9Y.jpg?originalFilename=swyftflo-d1-screens.jpg&width=2880&height=1720",
+            "opacity": 1
+          },
+          {
+            "id": "OO33S11XI",
+            "name": "Dark cards",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "auto",
+            "layout": "stack",
+            "stackDirection": "vertical",
+            "stackAlignment": "start",
+            "stackDistribution": "start",
+            "position": "relative",
+            "gap": "16px",
+            "padding": "24px 24px 0px 24px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "iDTJGlKul",
+                "name": "Row 1",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "auto",
+                "layout": "stack",
+                "stackDirection": "horizontal",
+                "stackAlignment": "start",
+                "stackDistribution": "start",
+                "position": "relative",
+                "gap": "16px",
+                "padding": "0px",
+                "opacity": 1,
+                "children": [
+                  {
+                    "id": "lZjGLkWNa",
+                    "name": "Quotations",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "1fr",
+                    "height": "688px",
+                    "position": "relative",
+                    "fill": "data:framer/asset-reference,M3UGcDzivnBWFuikHvMFfDBgJYY.jpg?originalFilename=swyftflo-d2-quotes.jpg&width=1376&height=1376",
+                    "opacity": 1,
+                    "overflow": "clip"
+                  },
+                  {
+                    "id": "fokOgk2rG",
+                    "name": "Task feed widget",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "1fr",
+                    "height": "688px",
+                    "position": "relative",
+                    "fill": "data:framer/asset-reference,R4OFWcuEG0EIjWth8osHQWFtGk.jpg?originalFilename=swyftflo-d3-feed.jpg&width=1376&height=1376",
+                    "opacity": 1,
+                    "overflow": "clip"
+                  }
+                ]
+              },
+              {
+                "id": "uil9ETvZA",
+                "name": "Integrations",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "916px",
+                "position": "relative",
+                "fill": "data:framer/asset-reference,bvTRHUFpAKeRHxHdMFmuOfmxsU.jpg?originalFilename=swyftflo-d4-integ.jpg&width=2784&height=1832",
+                "opacity": 1,
+                "overflow": "clip"
+              },
+              {
+                "id": "hWpD_HDox",
+                "name": "Flows",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "auto",
+                "layout": "stack",
+                "stackDirection": "horizontal",
+                "stackAlignment": "start",
+                "stackDistribution": "start",
+                "position": "relative",
+                "gap": "16px",
+                "padding": "0px",
+                "opacity": 1,
+                "children": [
+                  {
+                    "id": "fbz3l8L2Q",
+                    "name": "Route map",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "1fr",
+                    "height": "640px",
+                    "position": "relative",
+                    "fill": "data:framer/asset-reference,VIoi94IZ5KcgMrOTcqncszrMY1I.jpg?originalFilename=swyftflo-d5a-map.jpg&width=896&height=1280",
+                    "opacity": 1,
+                    "overflow": "clip"
+                  },
+                  {
+                    "id": "SphrHgBPB",
+                    "name": "Route setup",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "1fr",
+                    "height": "640px",
+                    "position": "relative",
+                    "fill": "data:framer/asset-reference,OxiTGDzBLrmXnWIcDsHdtRv4jR0.jpg?originalFilename=swyftflo-d5b-setup.jpg&width=896&height=1280",
+                    "opacity": 1,
+                    "overflow": "clip"
+                  },
+                  {
+                    "id": "LhFVL1YUY",
+                    "name": "Transport plan",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "1fr",
+                    "height": "640px",
+                    "position": "relative",
+                    "fill": "data:framer/asset-reference,xDcRiJV10WjD1zTZHTXljvKOOE.jpg?originalFilename=swyftflo-d5c-plan.jpg&width=896&height=1280",
+                    "opacity": 1,
+                    "overflow": "clip"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "k3KV3A9i6",
+        "name": "More case studies",
+        "type": "FrameNode",
+        "visible": true,
+        "width": "1fr",
+        "height": "auto",
+        "layout": "stack",
+        "stackDirection": "vertical",
+        "stackAlignment": "center",
+        "stackDistribution": "start",
+        "position": "relative",
+        "gap": "24px",
+        "padding": "96px 40px 40px 40px",
+        "fill": "rgb(255,255,255)",
+        "opacity": 1,
+        "children": [
+          {
+            "id": "U6qdErY8z",
+            "name": "Header",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "auto",
+            "maxWidth": "1360px",
+            "layout": "stack",
+            "stackDirection": "horizontal",
+            "stackAlignment": "end",
+            "stackDistribution": "space-between",
+            "position": "relative",
+            "gap": "0px",
+            "padding": "0px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "SplI3NqFL",
+                "name": "Title",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "layout": "stack",
+                "stackDirection": "horizontal",
+                "stackAlignment": "end",
+                "stackDistribution": "start",
+                "position": "relative",
+                "gap": "12px",
+                "padding": "0px",
+                "opacity": 1,
+                "children": [
+                  {
+                    "id": "Gu0CyInvW",
+                    "type": "RichTextNode",
+                    "visible": true,
+                    "width": "auto",
+                    "height": "auto",
+                    "position": "relative",
+                    "opacity": 1,
+                    "fontSize": "46px",
+                    "lineHeight": "1.1em",
+                    "letterSpacing": "-0.045em",
+                    "textColor": "rgb(20, 20, 20)",
+                    "fontWeight": 500,
+                    "text": "More",
+                    "copy": "More"
+                  },
+                  {
+                    "id": "zIX3dsgps",
+                    "type": "RichTextNode",
+                    "visible": true,
+                    "width": "auto",
+                    "height": "auto",
+                    "position": "relative",
+                    "opacity": 1,
+                    "fontSize": "46px",
+                    "lineHeight": "1.1em",
+                    "letterSpacing": "-0.045em",
+                    "textColor": "rgb(150, 150, 150)",
+                    "fontWeight": 500,
+                    "text": "case studies",
+                    "copy": "case studies"
+                  }
+                ]
+              },
+              {
+                "id": "vUwyNPBiX",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "13px",
+                "lineHeight": "1.4em",
+                "textColor": "rgb(120, 120, 120)",
+                "fontWeight": 400,
+                "text": "Explore how we partner with ambitious teams",
+                "copy": "Explore how we partner with ambitious teams"
+              }
+            ]
+          },
+          {
+            "id": "KNqqpfHMH",
+            "name": "Cards",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "auto",
+            "maxWidth": "1360px",
+            "layout": "stack",
+            "stackDirection": "horizontal",
+            "stackAlignment": "start",
+            "stackDistribution": "start",
+            "position": "relative",
+            "gap": "12px",
+            "padding": "0px",
+            "opacity": 1,
+            "children": [
+              {
+                "id": "hEz4clZlc",
+                "name": "Alras",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "620px",
+                "position": "relative",
+                "fill": "data:framer/asset-reference,0XJgBKpQ37IIBQgTk0K7QbFKC2s.jpg?originalFilename=alras-cover-vector.jpg&width=2400&height=1218",
+                "opacity": 1,
+                "overflow": "clip",
+                "link": {
+                  "href": "/work/alras",
+                  "openInNewTab": false,
+                  "smoothScroll": false,
+                  "rel": ""
+                },
+                "children": [
+                  {
+                    "id": "IYv3b23p1",
+                    "name": "Top",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "100px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "stackDirection": "horizontal",
+                    "stackAlignment": "start",
+                    "stackDistribution": "space-between",
+                    "left": "20px",
+                    "top": "20px",
+                    "right": "20px",
+                    "gap": "0px",
+                    "padding": "0px",
+                    "opacity": 1,
+                    "children": [
+                      {
+                        "id": "pZquQi3Oc",
+                        "name": "Client",
+                        "type": "FrameNode",
+                        "visible": true,
+                        "width": "auto",
+                        "height": "auto",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "start",
+                        "position": "relative",
+                        "gap": "12px",
+                        "padding": "10px 16px 10px 12px",
+                        "fill": "rgba(10,10,10,0.55)",
+                        "opacity": 1,
+                        "children": [
+                          {
+                            "id": "bxEhDdWtb",
+                            "name": "Logo",
+                            "type": "FrameNode",
+                            "visible": true,
+                            "width": "86px",
+                            "height": "20px",
+                            "position": "relative",
+                            "fill": "data:framer/asset-reference,40LQaPYgr7OomLTfmt5XsIu6wDo.png?originalFilename=u9x5MY2LyxSVjGWhqD1m8aJ7oyU.png&width=1968&height=463",
+                            "opacity": 1
+                          },
+                          {
+                            "id": "uFsUYqXKm",
+                            "type": "RichTextNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "position": "relative",
+                            "opacity": 1,
+                            "fontSize": "12px",
+                            "lineHeight": "1.4em",
+                            "textColor": "rgba(255, 255, 255, 0.7)",
+                            "fontWeight": 400,
+                            "text": "AI Travel Ops",
+                            "copy": "AI Travel Ops"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "IjE_yMpAB",
+                        "name": "Arrow",
+                        "type": "FrameNode",
+                        "visible": true,
+                        "width": "36px",
+                        "height": "36px",
+                        "layout": "stack",
+                        "stackDirection": "vertical",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "position": "relative",
+                        "gap": "0px",
+                        "padding": "0px",
+                        "fill": "rgba(10,10,10,0.55)",
+                        "opacity": 1,
+                        "children": [
+                          {
+                            "id": "t5oDXtOEl",
+                            "type": "RichTextNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "position": "relative",
+                            "opacity": 1,
+                            "fontSize": "15px",
+                            "lineHeight": "1.4em",
+                            "textColor": "rgb(255, 255, 255)",
+                            "fontWeight": 400,
+                            "text": "↗",
+                            "copy": "↗"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "coWCh364C",
+                "name": "Kintsugi",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "1fr",
+                "height": "620px",
+                "position": "relative",
+                "fill": "data:framer/asset-reference,IsJYatNgV1nYpueAMnCK5GzqZFc.png?originalFilename=Kintsugi+%E2%80%94+Send+Money+Hero+%28recreated%29+%281%29.png&width=1440&height=808",
+                "opacity": 1,
+                "overflow": "clip",
+                "link": {
+                  "href": "/case-studies/:inu791J09",
+                  "collectionItem": "kintsugi",
+                  "openInNewTab": false,
+                  "smoothScroll": false,
+                  "rel": ""
+                },
+                "children": [
+                  {
+                    "id": "qDxTN1WLh",
+                    "name": "Top",
+                    "type": "FrameNode",
+                    "visible": true,
+                    "width": "100px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "stackDirection": "horizontal",
+                    "stackAlignment": "start",
+                    "stackDistribution": "space-between",
+                    "left": "20px",
+                    "top": "20px",
+                    "right": "20px",
+                    "gap": "0px",
+                    "padding": "0px",
+                    "opacity": 1,
+                    "children": [
+                      {
+                        "id": "w1zZHkN2S",
+                        "name": "Client",
+                        "type": "FrameNode",
+                        "visible": true,
+                        "width": "auto",
+                        "height": "auto",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "start",
+                        "position": "relative",
+                        "gap": "12px",
+                        "padding": "10px 16px 10px 12px",
+                        "fill": "rgba(10,10,10,0.55)",
+                        "opacity": 1,
+                        "children": [
+                          {
+                            "id": "qfBtni557",
+                            "name": "Logo",
+                            "type": "FrameNode",
+                            "visible": true,
+                            "width": "86px",
+                            "height": "20px",
+                            "position": "relative",
+                            "fill": "data:framer/asset-reference,OAoIuEfv0MnkvB7Ra78e4WaY.png?originalFilename=kintsugi-logo-white.png&width=1967&height=463",
+                            "opacity": 1
+                          },
+                          {
+                            "id": "Mv1YhwVBq",
+                            "type": "RichTextNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "position": "relative",
+                            "opacity": 1,
+                            "fontSize": "12px",
+                            "lineHeight": "1.4em",
+                            "textColor": "rgba(255, 255, 255, 0.7)",
+                            "fontWeight": 400,
+                            "text": "Fintech · Payments",
+                            "copy": "Fintech · Payments"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "eoqE5UIjH",
+                        "name": "Arrow",
+                        "type": "FrameNode",
+                        "visible": true,
+                        "width": "36px",
+                        "height": "36px",
+                        "layout": "stack",
+                        "stackDirection": "vertical",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "position": "relative",
+                        "gap": "0px",
+                        "padding": "0px",
+                        "fill": "rgba(10,10,10,0.55)",
+                        "opacity": 1,
+                        "children": [
+                          {
+                            "id": "agKxp_ABd",
+                            "type": "RichTextNode",
+                            "visible": true,
+                            "width": "auto",
+                            "height": "auto",
+                            "position": "relative",
+                            "opacity": 1,
+                            "fontSize": "15px",
+                            "lineHeight": "1.4em",
+                            "textColor": "rgb(255, 255, 255)",
+                            "fontWeight": 400,
+                            "text": "↗",
+                            "copy": "↗"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Ifkly7Hlc",
+            "name": "CTA",
+            "type": "FrameNode",
+            "visible": true,
+            "width": "1fr",
+            "height": "560px",
+            "maxWidth": "1360px",
+            "layout": "stack",
+            "stackDirection": "vertical",
+            "stackAlignment": "start",
+            "stackDistribution": "end",
+            "position": "relative",
+            "gap": "20px",
+            "padding": "64px",
+            "fill": "rgb(15,23,42)",
+            "opacity": 1,
+            "overflow": "clip",
+            "children": [
+              {
+                "id": "uwzT2QlVy",
+                "name": "Backdrop",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "100px",
+                "height": "100px",
+                "position": "absolute",
+                "left": "0px",
+                "top": "0px",
+                "right": "0px",
+                "bottom": "0px",
+                "fill": "data:framer/asset-reference,LKt66n2tLzG2Hm7MaAyoURMhEuI.jpg?originalFilename=swyftflo-cta.jpg&width=2720&height=1120",
+                "opacity": 1
+              },
+              {
+                "id": "CefjzX1xW",
+                "name": "Shade",
+                "type": "FrameNode",
+                "visible": true,
+                "width": "100px",
+                "height": "100px",
+                "position": "absolute",
+                "left": "0px",
+                "top": "0px",
+                "right": "0px",
+                "bottom": "0px",
+                "fill": "linear-gradient(90deg, rgba(8,8,20,0.85) 0%, rgba(8,8,20,0.45) 55.00000000000001%, rgba(8,8,20,0.1) 100%)",
+                "opacity": 1
+              },
+              {
+                "id": "aB9Ge50Li",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "620px",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "46px",
+                "lineHeight": "1.1em",
+                "letterSpacing": "-0.045em",
+                "textColor": "rgb(255, 255, 255)",
+                "fontWeight": 500,
+                "text": "Have a product that needs to move faster?",
+                "copy": "Have a product that needs to move faster?"
+              },
+              {
+                "id": "zcPJQraql",
+                "type": "RichTextNode",
+                "visible": true,
+                "width": "480px",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "fontSize": "16px",
+                "lineHeight": "1.4em",
+                "textColor": "rgba(255, 255, 255, 0.75)",
+                "fontWeight": 400,
+                "text": "We design and ship AI products like Swyftflo, from first prompt to production.",
+                "copy": "We design and ship AI products like Swyftflo, from first prompt to production."
+              },
+              {
+                "id": "G3w_kl4PZ",
+                "type": "ComponentInstanceNode",
+                "visible": true,
+                "width": "auto",
+                "height": "auto",
+                "position": "relative",
+                "opacity": 1,
+                "component": "fewJyw42n"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

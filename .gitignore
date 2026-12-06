@@ -1,0 +1,7 @@
+dist/
+node_modules/
+.cloudflare/
+.asset-sources.json
+cloudflare-cli-cache/
+.env
+.env.*

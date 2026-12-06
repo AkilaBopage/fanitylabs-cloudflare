@@ -1,0 +1,241 @@
+html, body { margin: 0; }
+*, *::before, *::after { box-sizing: border-box; }
+#framer-home, #framer-home > main, #framer-home > main > div:first-child { display: contents; }
+:is(#framer-home, [data-site-navigation-root]) #overlay:has([data-framer-name="Contact Drawer"]) {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+}
+:is(#framer-home, [data-site-navigation-root]) #overlay > [data-framer-name="Blur BG"] {
+  position: absolute;
+  inset: 0;
+  background: #0008;
+  backdrop-filter: blur(5px);
+}
+:is(#framer-home, [data-site-navigation-root]) #overlay > [data-framer-name="Contact Drawer"] {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: min(540px, 100%);
+  height: 100%;
+}
+:is(#framer-home, [data-site-navigation-root]) #overlay [data-framer-name="Scroll area"] { overflow: auto; }
+.migration-form-status { color: #292929; font: 14px/1.5 sans-serif; margin: .75rem 0; }
+
+[data-reference-nav] {
+  position: fixed;
+  z-index: 10;
+  inset: 16px auto auto 50%;
+  translate: -50% 0;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+}
+[data-reference-nav="phone"] { top: 24px; z-index: 9; }
+#shared-site-footer { width: 100%; }
+[data-footer-wordmark] { max-width: 100%; opacity: 1 !important; }
+[data-footer-wordmark] foreignObject { overflow: visible; }
+[data-job-category][hidden] { display: none !important; }
+
+[data-framer-entry] { transition: opacity .55s cubic-bezier(.22,1,.36,1), transform .6s cubic-bezier(.22,1,.36,1); }
+[data-framer-entry]:not([data-entry-visible]) {
+  opacity: 0;
+  transform: var(--framer-entry-translate);
+}
+[data-product-carousel] { opacity: 1 !important; }
+[data-product-carousel] ul[data-ticker-direction] {
+  left: 0 !important;
+  animation: product-ticker var(--ticker-duration) linear infinite paused;
+}
+[data-product-carousel][data-carousel-visible]:not(:hover) ul[data-ticker-direction] { animation-play-state: running; }
+[data-product-carousel] ul[data-ticker-direction="right"] { animation-direction: reverse; }
+@keyframes product-ticker { to { transform: translateX(calc(-1 * var(--ticker-distance))); } }
+
+[data-team-entrance][data-team-pending] { opacity: 0; }
+[data-team-entrance][data-team-visible] {
+  animation: team-entrance 1s cubic-bezier(.22, 1, .36, 1) 120ms backwards;
+}
+@keyframes team-entrance {
+  from { opacity: 0; transform: translateY(40px) scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+[data-team-portraits] {
+  --team-card-size: min(88px, calc((100vw - 100px) / 9));
+  --team-step: calc(var(--team-card-size) + 8px);
+  --team-transition: 400ms var(--framer-component-spring);
+}
+[data-team-portraits] > :is([data-framer-name^="Image -"], [data-framer-name^="Name -"]) {
+  --team-row-left: calc(50% + var(--team-step) * (var(--team-index) - 4) - var(--team-card-size) / 2);
+}
+[data-team-portraits] > [data-framer-name^="Image -"] {
+  left: var(--team-rest-left) !important;
+  right: auto !important;
+  transition: left var(--team-transition), top var(--team-transition), width var(--team-transition),
+    height var(--team-transition), transform var(--team-transition), border-radius var(--team-transition);
+}
+[data-team-portraits] > [data-framer-name^="Name -"] {
+  left: var(--team-row-left) !important;
+  width: var(--team-card-size) !important;
+  pointer-events: none;
+  transition: opacity var(--team-transition), translate var(--team-transition);
+}
+[data-team-portraits]:is(:hover, :focus-visible) > [data-framer-name^="Image -"] {
+  left: var(--team-row-left) !important;
+  top: 0 !important;
+  width: var(--team-card-size) !important;
+  height: var(--team-card-size) !important;
+  border-radius: 20px !important;
+  transform: rotate(0deg) !important;
+}
+[data-team-portraits]:is(:hover, :focus-visible) > [data-framer-name^="Name -"] {
+  opacity: 1 !important;
+  translate: 0 16px;
+}
+
+#growth-call { scroll-margin-top: 92px; }
+.growth-call-title { font: inherit; letter-spacing: inherit; line-height: inherit; text-align: inherit; margin: 0; }
+.growth-call-cursor { animation: growth-call-cursor 900ms step-end infinite; }
+@keyframes growth-call-cursor { 50% { opacity: 0; } }
+.growth-calendar-support {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .25rem .75rem;
+  color: #fff;
+  font: 500 13px/1.45 Poppins, sans-serif;
+  text-align: center;
+}
+.growth-calendar-support [role="status"]:empty { display: none; }
+.growth-calendar-fallback {
+  color: inherit;
+  text-underline-offset: .22em;
+}
+[data-growth-calendar] { width: 100%; }
+#growth-call:not([data-booking-state="ready"]) [data-growth-calendar] { min-height: var(--growth-calendar-height); }
+#growth-call [data-framer-name="Calendar card"][hidden] { display: none !important; }
+[data-growth-calendar] iframe { display: block; border: 0; max-width: 100%; }
+
+:is(#framer-home, [data-site-navigation-root]) {
+  --framer-motion-ease: cubic-bezier(.22, 1, .36, 1);
+  --framer-motion-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --framer-component-spring: linear(0, .139, .396, .635, .81, .92, .98, 1.006, 1.015,
+    1.014, 1.011, 1.007, 1.004, 1.002, 1.001, 1);
+}
+
+:is(#framer-home, [data-site-navigation-root]) .site-menu-portal {
+  top: var(--site-menu-top, 86px) !important;
+  left: 50% !important;
+  translate: -50% 0;
+  transform-origin: top center;
+  animation: site-menu-open 280ms var(--framer-motion-ease) both;
+}
+
+:is(#framer-home, [data-site-navigation-root]) .site-menu-portal [role="dialog"] {
+  max-width: calc(100vw - 32px);
+  max-height: calc(100dvh - var(--site-menu-top, 86px) - 12px);
+  overflow: auto;
+}
+
+:is(#framer-home, [data-site-navigation-root]) .site-menu-leaving {
+  pointer-events: none;
+  animation: site-menu-close 130ms ease-in both;
+}
+
+@keyframes site-menu-open {
+  from { opacity: 0; transform: translateY(-8px) scale(.98); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes site-menu-close {
+  to { opacity: 0; transform: translateY(-5px) scale(.99); }
+}
+
+:is(#framer-home, [data-site-navigation-root]) .site-mobile-open { transform-origin: top center !important; }
+:is(#framer-home, [data-site-navigation-root]) .site-mobile-open [data-framer-name$="delay"] {
+  animation: menu-link-in 300ms var(--framer-motion-ease) both;
+}
+:is(#framer-home, [data-site-navigation-root]) .site-mobile-open [data-framer-name^="Services -"] { animation-delay: 65ms; }
+:is(#framer-home, [data-site-navigation-root]) .site-mobile-open [data-framer-name^="Pricing -"] { animation-delay: 130ms; }
+:is(#framer-home, [data-site-navigation-root]) .site-mobile-open [data-framer-name^="Blog -"] { animation-delay: 195ms; }
+
+@keyframes menu-link-in {
+  from { translate: 0 -8px; opacity: 0; }
+  to { translate: none; opacity: 1; }
+}
+
+:is(#framer-home, [data-site-navigation-root]) nav [data-framer-name="Chevron"] {
+  transition: rotate 220ms var(--framer-motion-ease);
+}
+[data-site-navigation-root] nav [data-menu-trigger]::after {
+  content: "";
+  display: inline-block;
+  width: .38em;
+  height: .38em;
+  margin-left: .45em;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  vertical-align: .2em;
+  rotate: 45deg;
+  transition: rotate 220ms var(--framer-motion-ease);
+}
+[data-site-navigation-root] nav [data-menu-trigger][aria-expanded="true"]::after { rotate: 225deg; }
+:is(#framer-home, [data-site-navigation-root]) nav :has(> * > .framer-text > [data-menu-trigger][aria-expanded="true"]) > [data-framer-name="Chevron"] {
+  rotate: 180deg;
+}
+
+:is(#framer-home, [data-site-navigation-root]) [data-framer-name="Book a Call"],
+:is(#framer-home, [data-site-navigation-root]) :is([aria-label="Contact Form"], nav [data-booking-link]) {
+  transition: scale 260ms var(--framer-motion-spring), translate 260ms var(--framer-motion-ease),
+    filter 180ms ease, box-shadow 260ms var(--framer-motion-ease);
+}
+
+:is(#framer-home, [data-site-navigation-root]) [data-framer-name="Book a Call"]:is(:hover, :focus-visible),
+:is(#framer-home, [data-site-navigation-root]) :is([aria-label="Contact Form"], nav [data-booking-link]):is(:hover, :focus-visible) {
+  translate: 0 -2px;
+  scale: 1.035;
+  filter: brightness(1.06);
+}
+
+:is(#framer-home, [data-site-navigation-root]) :is([data-framer-name="Book a Call"], [aria-label="Contact Form"], nav [data-booking-link]):active {
+  translate: none;
+  scale: .97;
+}
+
+#framer-home [data-framer-name="Main CTA"] {
+  --book-button-transition: 500ms var(--framer-component-spring);
+  transition: box-shadow var(--book-button-transition);
+}
+#framer-home [data-framer-name="Main CTA"] [data-framer-name="Me + You"] {
+  flex: 0 0 auto;
+  justify-content: flex-start;
+  width: 28px;
+  transition: width var(--book-button-transition);
+}
+#framer-home [data-framer-name="Main CTA"] :is([data-framer-name="You Circle"], .framer-1940qgx-container) {
+  transition: translate var(--book-button-transition);
+}
+#framer-home [data-framer-name="Main CTA"] [data-framer-name="Open"] {
+  display: block;
+  pointer-events: none;
+}
+#framer-home [data-framer-name="Main CTA"]:is(:hover, :focus-visible) {
+  box-shadow: inset 0 2px 4px #fff6, 0 0 0 1px var(--token-46244ad7-86a7-41b8-b44b-214d95b54c13, #828282) !important;
+}
+#framer-home [data-framer-name="Main CTA"]:is(:hover, :focus-visible) [data-framer-name="Me + You"] { width: 78px; }
+#framer-home [data-framer-name="Main CTA"]:is(:hover, :focus-visible) .framer-1940qgx-container { translate: 32px 0; }
+#framer-home [data-framer-name="Main CTA"]:is(:hover, :focus-visible) [data-framer-name="You Circle"] { translate: 50px 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-framer-entry] { opacity: 1 !important; transform: none !important; transition: none; }
+  [data-product-carousel] ul[data-ticker-direction], .growth-call-cursor { animation: none; }
+  [data-site-navigation-root] nav [data-menu-trigger]::after { transition: none; }
+  :is(#framer-home, [data-site-navigation-root]) :is(.site-menu-portal, .site-mobile-open [data-framer-name$="delay"]) {
+    animation: none;
+  }
+  [data-team-entrance] { opacity: 1 !important; animation: none !important; }
+  [data-team-portraits] > *, #framer-home [data-framer-name="Main CTA"] * { transition: none !important; }
+  :is(#framer-home, [data-site-navigation-root]) :is([data-framer-name="Main CTA"],
+    [data-framer-name="Book a Call"], [aria-label="Contact Form"], nav [data-booking-link], nav [data-framer-name="Chevron"]) {
+    transition: none;
+    translate: none;
+    scale: none;
+  }
+}
